@@ -1,0 +1,10 @@
+# ... other existing rules (like node_modules, .next/, etc.)
+
+# Environment variables
+# Ignore all .env files
+.env*
+!.env.example
+
+# macOS specific files
+.DS_Store
+.env
